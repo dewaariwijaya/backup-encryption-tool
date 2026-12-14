@@ -1,0 +1,11 @@
+Sample backup file for trying backup-encryption-tool.
+
+Try it:
+  python3 ../backup_encryption_tool.py encrypt sample_backup.txt
+  python3 ../backup_encryption_tool.py inspect sample_backup.txt.bakenc
+  python3 ../backup_encryption_tool.py verify  sample_backup.txt.bakenc
+  python3 ../backup_encryption_tool.py decrypt sample_backup.txt.bakenc --force
+
+In a real backup this file might hold recovery codes, exported notes, or
+a database dump. Whatever it holds, the passphrase is the only key:
+store it in a password manager, because it cannot be recovered.
